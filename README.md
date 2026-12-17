@@ -1,0 +1,1 @@
+# Strona-Simple-explorer
